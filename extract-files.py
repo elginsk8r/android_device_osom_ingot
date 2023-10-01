@@ -19,6 +19,7 @@ from extract_utils.main import (
 
 namespace_imports = [
     'device/osom/ingot',
+    'hardware/qcom-caf/common/libqti-perfd-client',
     'hardware/qcom-caf/sm8450-6.6',
     'hardware/qcom-caf/wlan',
     'vendor/qcom/opensource/commonsys/display',
