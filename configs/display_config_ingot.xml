@@ -6,57 +6,17 @@
 <displayConfiguration>
     <screenBrightnessMap>
         <point>
-            <value>0.02442</value>
-            <nits>3.8</nits>
+            <value>0.0</value>
+            <nits>4.05</nits>
         </point>
         <point>
-            <value>0.02735</value>
-            <nits>4.4</nits>
-        </point>
-        <point>
-            <value>0.03810</value>
-            <nits>7.3</nits>
-        </point>
-        <point>
-            <value>0.05446</value>
-            <nits>13.0</nits>
-        </point>
-        <point>
-            <value>0.07619</value>
-            <nits>24.8</nits>
-        </point>
-        <point>
-            <value>0.10891</value>
-            <nits>51.3</nits>
-        </point>
-        <point>
-            <value>0.19609</value>
-            <nits>108.5</nits>
-        </point>
-        <point>
-            <value>0.31844</value>
-            <nits>181.8</nits>
-        </point>
-        <point>
-            <value>0.47399</value>
-            <nits>281.4</nits>
-        </point>
-        <point>
-            <value>0.66520</value>
-            <nits>412.3</nits>
-        </point>
-        <point>
-            <value>0.77875</value>
-            <nits>497.1</nits>
-        </point>
-        <point>
-            <value>1.00000</value>
-            <nits>662.3</nits>
+            <value>1.0</value>
+            <nits>653.1</nits>
         </point>
     </screenBrightnessMap>
-    <screenBrightnessDefault>0.27009</screenBrightnessDefault>
+    <screenBrightnessDefault>0.35890</screenBrightnessDefault>
     <highBrightnessMode enabled="true">
-        <transitionPoint>0.78046</transitionPoint>
+        <transitionPoint>0.75452</transitionPoint>
         <minimumLux>10000</minimumLux>
         <timing>
             <timeWindowSecs>1800</timeWindowSecs>
@@ -76,83 +36,83 @@
             <map>
                 <point>
                     <first>0</first>
-                    <second>0.02979</second>
+                    <second>0.00196</second>
                 </point>
                 <point>
                     <first>1</first>
-                    <second>0.04615</second>
+                    <second>0.00953</second>
                 </point>
                 <point>
                     <first>2</first>
-                    <second>0.06471</second>
+                    <second>0.02248</second>
                 </point>
                 <point>
                     <first>3</first>
-                    <second>0.07057</second>
+                    <second>0.02736</second>
                 </point>
                 <point>
                     <first>4</first>
-                    <second>0.07448</second>
+                    <second>0.03127</second>
                 </point>
                 <point>
                     <first>8</first>
-                    <second>0.08376</second>
+                    <second>0.04153</second>
                 </point>
                 <point>
                     <first>12</first>
-                    <second>0.09011</second>
+                    <second>0.04861</second>
                 </point>
                 <point>
                     <first>20</first>
-                    <second>0.09744</second>
+                    <second>0.05814</second>
                 </point>
                 <point>
                     <first>33</first>
-                    <second>0.10476</second>
+                    <second>0.06766</second>
                 </point>
                 <point>
                     <first>55</first>
-                    <second>0.11258</second>
+                    <second>0.08134</second>
                 </point>
                 <point>
                     <first>90</first>
-                    <second>0.12381</second>
+                    <second>0.09795</second>
                 </point>
                 <point>
                     <first>148</first>
-                    <second>0.14921</second>
+                    <second>0.11896</second>
                 </point>
                 <point>
                     <first>245</first>
-                    <second>0.17949</second>
+                    <second>0.14778</second>
                 </point>
                 <point>
                     <first>403</first>
-                    <second>0.22320</second>
+                    <second>0.18955</second>
                 </point>
                 <point>
                     <first>665</first>
-                    <second>0.28278</second>
+                    <second>0.24573</second>
                 </point>
                 <point>
                     <first>1097</first>
-                    <second>0.36264</second>
+                    <second>0.31779</second>
                 </point>
                 <point>
                     <first>1808</first>
-                    <second>0.45079</second>
+                    <second>0.40401</second>
                 </point>
                 <point>
                     <first>2981</first>
-                    <second>0.54676</second>
+                    <second>0.50196</second>
                 </point>
                 <point>
                     <first>5000</first>
-                    <second>0.65446</second>
+                    <second>0.61261</second>
                 </point>
                 <point>
                     <first>10000</first>
-                    <second>0.86056</second>
+                    <second>0.84319</second>
                 </point>
                 <point>
                     <first>20000</first>
@@ -174,5 +134,5 @@
             </blockingZoneThreshold>
         </lowerBlockingZoneConfigs>
     </refreshRate>
-    <defaultDozeBrightness>0.05885</defaultDozeBrightness>
+    <defaultDozeBrightness>0.01808</defaultDozeBrightness>
 </displayConfiguration>
