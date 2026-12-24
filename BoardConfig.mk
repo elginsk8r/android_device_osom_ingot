@@ -38,6 +38,9 @@ BOARD_USES_GENERIC_KERNEL_IMAGE := true
 
 TARGET_KERNEL_PLATFORM_TARGET := ingot
 TARGET_KERNEL_SOURCE := vendor/osom/ingot-build
+TARGET_KERNEL_SOURCE_STEM := \
+    vendor/osom/ingot-kernel \
+    vendor/osom/ingot-modules
 TARGET_KERNEL_VERSION := 6.6
 
 # Kernel Modules
